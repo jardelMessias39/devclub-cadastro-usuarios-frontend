@@ -1,0 +1,35 @@
+
+# 🚀 Sistema de Cadastro de Usuários (Full Stack)
+
+Este projeto é uma aplicação completa de gerenciamento de usuários, desenvolvida para unir uma interface moderna e intuitiva a um backend robusto. O foco principal foi a implementação de um CRUD completo com otimização de código e foco em Experiência do Usuário (UX).
+
+## 🛠️ Funcionalidades
+
+- **CRUD Completo:** Criação, Listagem, Edição e Deleção de usuários.
+- **Inteligência de Interface:** Um único formulário e botão que alternam automaticamente entre as funções de "Cadastrar" e "Salvar Alteração" com base no contexto.
+- **Organização Automática:** Listagem de usuários sempre exibida em **ordem alfabética**, facilitando a localização de registros.
+- **Feedback ao Usuário:** Notificações de sucesso/erro e limpeza automática de campos após cada operação.
+- **Foco Automático (UX):** O cursor do mouse retorna ao primeiro campo após o cadastro, permitindo inserções rápidas e contínuas.
+
+## 💻 Técnicas e Tecnologias Utilizadas
+
+### **Frontend (React.js)**
+- **Styled Components:** Estilização avançada com suporte a temas dinâmicos e estados de hover/transição.
+- **React Router Dom:** Gerenciamento de rotas e navegação entre páginas.
+- **Hooks Modernos:**
+  - `useRef`: Manipulação otimizada de inputs.
+  - `useState` e `useEffect`: Gerenciamento de estado e sincronização com a API.
+  - `useLocation`: Passagem de dados entre rotas para funcionalidade de edição.
+- **Axios:** Integração com o backend através de uma instância centralizada (`api.js`).
+
+### **Backend & Integração**
+- **Node.js & Express:** Servidor para processamento das requisições.
+- **Prisma & MongoDB:** Modelagem de dados e persistência no banco de dados.
+- **Lógica Híbrida:** Implementação de uma função unificada (`handleSave`) que gerencia métodos `POST` e `PUT` de forma inteligente.
+- **Tratamento de Erros:** Estrutura `try/catch` para garantir a resiliência da aplicação.
+
+## 🌟 Diferenciais Técnicos
+> "O projeto destaca-se pela alta reutilização de componentes e lógica simplificada. Ao invés de múltiplas telas redundantes, a aplicação utiliza estados do React para transformar o formulário de cadastro em uma ferramenta de edição em tempo real."
+
+---
+Desenvolvido por **Jardel** durante a jornada no DevClub. 🚀
