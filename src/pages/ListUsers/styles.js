@@ -9,29 +9,53 @@ export const Container = styled.div`
     background-color: #181f36; // Cor escura de fundo padrão
     padding: 20px;
 `;
+export const Title = styled.h2`
+
+    color: #fff;
+    text-align: center;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-top: 20px;
+`;
+export const ContainerUsers = styled.div`
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+margin: 40px 0;
+
+@media (max-width: 750px){
+    grid-template-columns: 1fr; // Muda para uma coluna em telas menores
+}
+`
 
 export const CardUsuario = styled.div` // Bota o C maiúsculo por boa prática
     background-color: #181f36;
     padding: 16px;
-    border-radius: 10px;
+    border-radius: 32px;
     margin-bottom: 15px;
     width: 100%;
-    max-width: 700px; // Para não ficar largo demais
+    max-width: 400px; // Para não ficar largo demais
     display: flex;
     justify-content: space-between; // Joga o texto de um lado e a lixeira do outro
     align-items: center;
-    gap: 40px;
-    padding-left: 20px;
+    gap: 20px;
+    
 
-    div {
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
+    h3 {
+        color: #fff;
+        font-size: 24px;
+        margin-bottom: 3px;
+        text-transform: capitalize; // Deixa a primeira letra maiúscula
     }
+
+    
 
     p {
         color: #fff;
         font-weight: 500;
+        font-size: 14px;
     }
 
     span {
@@ -40,15 +64,23 @@ export const CardUsuario = styled.div` // Bota o C maiúsculo por boa prática
     }
 `;
 export const TrashIcon = styled.img` // Precisa ser 'img' para aceitar o src
-    width: 24px;
-    height: 24px;
+   
     cursor: pointer;
     background-color: transparent;
     border: none;
+    padding-left: 20px;
 
    
     &:hover {
     transform: scale(1.1);
     filter: brightness(1.2);
 }
+&:active {
+    opacity: 0.5;
+}
 `;
+export const AvatarUser = styled.img`
+    
+    height: 80px;
+    
+`

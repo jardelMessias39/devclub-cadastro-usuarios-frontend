@@ -3,8 +3,10 @@ import { useNavigate } from 'react-router-dom';
 import api from '../../services/api'; // Importar a instância do axios configurada
 import Button from '../../components/Button';
 import BackgroundImage from '../../components/Background';
-import { Container, CardUsuario, TrashIcon } from './styles'; // Importe os estilos que você criou para a Listagem de Usuários
+import { Container, CardUsuario, TrashIcon, AvatarUser, ContainerUsers,Title } from './styles'; // Importe os estilos que você criou para a Listagem de Usuários
 import Trash from '../../assets/trash.svg';
+
+
 
 function ListUsers() {
     const [usuarios, setUsuarios] = useState([]); // 1. Criar o estado
@@ -43,13 +45,14 @@ function handleEdit(user) {
         <Container> 
             {/* O ideal aqui seria usar o seu <Container> */}
             <BackgroundImage />
-            <h1>Listagem de Usuários</h1>
-
+            <Title>Listagem de Usuários</Title>
+            <ContainerUsers>
             {/* 3. O MAP corrigido */}
            {usuarios.map((user) => (
     <CardUsuario key={user.id}>
+        <AvatarUser src= {`https://avatar.iran.liara.run/public?username=${user.id}`}/>
         <div>
-            <p>Nome: {user.name}</p>
+            <h3> {user.name}</h3>
             <p>Idade: {user.age}</p>
             <p>Email: {user.email}</p>
         </div>
@@ -58,7 +61,9 @@ function handleEdit(user) {
             <TrashIcon src={Trash} onClick={() => deleteUser(user.id)} alt='icone-lixo'/>
         </div>
     </CardUsuario>
+    
 ))}
+</ContainerUsers>
             
 
              {/* Botão para voltar para a Home */}
